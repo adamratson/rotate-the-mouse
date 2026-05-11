@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rotate the Mouse</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Rotate the Mouse</h1>
+        <div id="scoreboard">
+          <span>Round: <strong id="round-num">1</strong></span>
+          <span>Score: <strong id="total-score">0</strong></span>
+          <span>Best: <strong id="best-score">&#8212;</strong></span>
+        </div>
+      </header>
+
+      <div id="game-area">
+        <div class="viewport-wrapper">
+          <p class="label">Target</p>
+          <canvas id="canvas-target"></canvas>
+        </div>
+        <div class="viewport-wrapper">
+          <p class="label">Yours <span class="hint">(drag to rotate)</span></p>
+          <canvas id="canvas-player"></canvas>
+        </div>
+      </div>
+
+      <div id="controls">
+        <button id="btn-submit">Submit</button>
+        <button id="btn-reset">Reset Rotation</button>
+      </div>
+
+      <div id="feedback" style="display:none">
+        <p id="feedback-score"></p>
+        <p id="feedback-delta"></p>
+        <button id="btn-next">Next Round &#8594;</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
